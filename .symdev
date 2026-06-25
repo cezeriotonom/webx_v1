@@ -1,0 +1,18 @@
+{
+  "project_id" : 2178,
+  "project_name" : "webx_v1",
+  "language" : "WEB",
+  "ai_chat_id" : "1gNrqZDMQCDLssKeZ-4TkDtzE7Ft_16jX",
+  "active_llm_provider" : "gemini",
+  "ai_chat_sessions" : {
+    "gemini" : "1gNrqZDMQCDLssKeZ-4TkDtzE7Ft_16jX"
+  },
+  "last_opened" : 1782419061382,
+  "symdev_account_email" : "cezeriotonom@gmail.com",
+  "llm_account_email" : "symdev.basic@gmail.com",
+  "github_repo_url" : "https://github.com/cezeriotonom/webx_v1.git",
+  "build_command" : null,
+  "run_command" : null,
+  "open_browser_url" : "file:///C:/Users/Teknofest/SymDev_Projects/webx_v1/index.html",
+  "arduino_board" : null
+}
